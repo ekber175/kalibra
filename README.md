@@ -2,8 +2,21 @@
 
 **Çok kiracılı (Multi-Tenant) B2B2C Klinik Beslenme Karar Destek Sistemi (CDSS)** ve **Human-in-the-Loop (HITL) AI Kalibrasyon Altyapısı**.
 
-> **Canlı Demo:** `[Canlı Demo URL]`  
+> **Canlı Demo:** [https://kalibra-ochre.vercel.app/](https://kalibra-ochre.vercel.app/)  
 > **Klinik Davet Kodu (Danışan Portalı):** `BIRICIK-VIP`
+
+---
+
+## Ekran Görüntüleri
+
+### Klinik Uzmanı Paneli (HITL Kalibrasyon & Danışan Yönetimi)
+![Kalibra Klinik Uzmanı Paneli](docs/screenshots/klinik-panel.png)
+
+### Danışan Portalı & Alerji-Güvenli "Ne Yesem?"
+![Kalibra Danışan Portalı](docs/screenshots/danisan-portal.png)
+
+### Antetli A4 Klinik Özet Raporu (PDF)
+![Kalibra Klinik Özet Raporu](docs/screenshots/klinik-rapor.png)
 
 ---
 
@@ -20,6 +33,7 @@ Platform, tek bir PostgreSQL / Next.js omurgası üzerinde iki canlı senkronize
 - **Veritabanı & Kimlik Doğrulama:** Supabase PostgreSQL + Multi-Tenant RLS + `SECURITY DEFINER` RPC'ler
 - **Görsel & Planlama AI:** Google Gemini 3.8 Flash (Structured JSON Schema)
 - **Mobil İstemci İskeleti:** Flutter (`/mobile`, anahtarsız sunucu proxy entegrasyonu)
+- **Mühendislik Yönetişimi:** Kök dizindeki `.agent/` klasörü, geliştirme ve güvenlik denetimi sürecinde kullanılan AI destekli mühendislik kurallarını (multi-tenant RLS, KVKK/PII ve QA protokolleri) belgelemek amacıyla tutulmaktadır.
 
 ---
 
@@ -95,7 +109,7 @@ Uygulama `http://localhost:3000` adresinde açılır (`/login` → Rol Seçim Ka
 - Vercel proje ayarlarında **Root Directory** alanını **`web`** olarak seçin.
 - Yukarıdaki tüm ortam değişkenlerini Vercel **Environment Variables** bölümüne ekleyin.
 - Gemini kullanan 3 sunucu rotası (`analyze-meal`, `client-portal/analyze-meal`, `client-portal/meal-suggestions`) `export const maxDuration = 60;` ve tüm 8 API rotası `Cache-Control: no-store` ile yapılandırılmıştır.
-- Yayına alındıktan sonra bu dosyanın üst kısmındaki `[Canlı Demo URL]` alanını güncelleyin.
+- Canlı demo dağıtımı: [https://kalibra-ochre.vercel.app/](https://kalibra-ochre.vercel.app/)
 
 ---
 
