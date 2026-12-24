@@ -38,3 +38,7 @@ mobile/macos/Pods/
 mobile/.idea/
 mobile/android/local.properties
 *.iml
+
+# İç geliştirme iş akışı yapılandırması
+.agent/
+web/AGENTS.md

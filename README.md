@@ -33,7 +33,6 @@ Platform, tek bir PostgreSQL / Next.js omurgası üzerinde iki canlı senkronize
 - **Veritabanı & Kimlik Doğrulama:** Supabase PostgreSQL + Multi-Tenant RLS + `SECURITY DEFINER` RPC'ler
 - **Görsel & Planlama AI:** Google Gemini 3.8 Flash (Structured JSON Schema)
 - **Mobil İstemci İskeleti:** Flutter (`/mobile`, anahtarsız sunucu proxy entegrasyonu)
-- **Mühendislik Yönetişimi:** Kök dizindeki `.agent/` klasörü, geliştirme ve güvenlik denetimi sürecinde kullanılan AI destekli mühendislik kurallarını (multi-tenant RLS, KVKK/PII ve QA protokolleri) belgelemek amacıyla tutulmaktadır.
 
 ---
 
